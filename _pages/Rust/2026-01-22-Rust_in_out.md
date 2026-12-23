@@ -1,5 +1,6 @@
 ---
 title: "러스트 표준 입출력 방법 정리"
+description: "백준 문제를 러스트로 풀 때 필요한 표준 입출력 방법을 정리합니다. 한 줄, 여러 줄, 여러 숫자 입력과 출력 예제 코드를 다룹니다."
 tags: [Rust, Baekjoon]
 toc: true
 math: true
